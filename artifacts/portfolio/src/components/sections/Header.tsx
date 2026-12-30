@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import "../../styles/header.css";
 import logoVK from "../../assets/logo_VK.png";
 
@@ -17,16 +18,20 @@ interface HeaderProps {
 
 export default function Header({ showNav = true }: HeaderProps) {
   const [pastHero, setPastHero] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-  const scrollTo = (id: string) =>
+  const scrollTo = (id: string) => {
+    setMenuOpen(false);
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  };
 
-  // Fire once the hero-track bottom edge clears the header height (64px)
+  // Show header once the hero-track bottom edge clears the header height (64px).
+  // Pauses detection while the mobile menu is open.
   useEffect(() => {
     const handleScroll = () => {
+      if (menuOpen) return;
       const track = document.querySelector(".hero-track") as HTMLElement | null;
       if (!track) {
-        // fallback: use viewport height if hero-track doesn't exist
         setPastHero(window.scrollY > window.innerHeight * 0.9);
         return;
       }
@@ -35,7 +40,7 @@ export default function Header({ showNav = true }: HeaderProps) {
     window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [menuOpen]);
 
   // Framer Motion variants
   const headerVariants = {
@@ -177,7 +182,44 @@ export default function Header({ showNav = true }: HeaderProps) {
               </motion.div>
             </nav>
 
+            {/* ── Mobile hamburger ── */}
+            <div className="header-mobile">
+              <button
+                className={`header-hamburger ${menuOpen ? "header-hamburger--open" : ""}`}
+                aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+                onClick={() => setMenuOpen(!menuOpen)}
+              >
+                {menuOpen ? <X size={22} /> : <Menu size={22} />}
+              </button>
+            </div>
+
           </div>
+
+          {/* ── Mobile dropdown menu ── */}
+          <AnimatePresence>
+            {menuOpen && (
+              <motion.div
+                className="header-mobile-menu"
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: "auto" }}
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: 0.25, ease: "easeInOut" }}
+              >
+                <nav aria-label="Mobile navigation">
+                  {navItems.map((item) => (
+                    <button
+                      key={item.href}
+                      className="header-mobile-link"
+                      onClick={() => scrollTo(item.href)}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </nav>
+              </motion.div>
+            )}
+          </AnimatePresence>
         </motion.header>
       )}
     </AnimatePresence>

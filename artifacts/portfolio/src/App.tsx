@@ -12,12 +12,13 @@ import Skills              from "@/components/sections/Skills";
 import Experience          from "@/components/sections/Experience";
 import Analytics           from "@/components/sections/Analytics";
 import Portfolio           from "@/components/sections/Portfolio";
-import Testimonials        from "@/components/sections/Testimonials";
+// import Testimonials        from "@/components/sections/Testimonials";
 import Contact             from "@/components/sections/Contact";
 import Footer              from "@/components/sections/Footer";
 import FloatingCTA         from "@/components/sections/FloatingCTA";
 import Header              from "@/components/sections/Header";
-import FunnelAndCaseStudies from "@/components/sections/FunnelAndCaseStudies";
+import FunnelAndCaseStudies from "@/components/sections/Funnelandcasestudies";
+import Acheivements         from "./components/sections/Acheivements";
 
 const queryClient = new QueryClient();
 
@@ -69,8 +70,13 @@ function Home() {
         <FunnelAndCaseStudies />
       </div>
 
+      {/* Achievements */}
+      <div id="achievements">
+        <Acheivements />
+      </div>
+
       <div id="portfolio">   <Portfolio />   </div>
-      <Testimonials />
+      {/* <Testimonials /> */}
       <div id="contact">     <Contact />     </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-12">

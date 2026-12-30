@@ -16,6 +16,7 @@
   top: 0;
   width: 100%;
   height: 100vh;
+  height: 100dvh;
   overflow: hidden;
 }
 
@@ -223,9 +224,16 @@
   .about-track        { height: auto; }
   .about-sticky       { position: relative; height: auto; overflow: visible; }
   .about-rail         { flex-direction: column; width: 100%; transform: none !important; }
-  .about-panel        { width: 100%; height: auto; min-height: 100vh; }
+  .about-panel        { width: 100%; height: auto; min-height: 100vh; min-height: 100dvh; padding: 56px 6vw 40px; }
+  .about-panel::after { display: none; }
   .about-big-label    { font-size: 18vw; }
+  .about-big-label--outline { padding-left: 0; }
+  .about-panel-heading { font-size: clamp(30px, 8vw, 44px); }
   .about-skills-list  { grid-template-columns: 1fr; }
-  .about-stats-grid   { grid-template-columns: 1fr; }
+  .about-stats-grid   { grid-template-columns: 1fr; gap: 24px; }
   .about-scroll-cue   { display: none; }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-big-label--outline { padding-left: 3vw; }
 }

@@ -9,6 +9,18 @@
   z-index: 10;
 }
 
+@media (max-width: 640px) {
+  .skills-section {
+    padding: 64px 20px;
+  }
+  .skills-header {
+    margin-bottom: 40px;
+  }
+  .skills-btn-wrapper {
+    margin-top: 32px;
+  }
+}
+
 @media (min-width: 1024px) {
   .skills-section {
     padding-left: 48px;

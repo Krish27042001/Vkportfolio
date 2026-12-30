@@ -11,6 +11,19 @@
   z-index: 10;
 }
 
+@media (max-width: 640px) {
+  .footer {
+    padding: 40px 20px;
+  }
+  .footer-social-link {
+    padding: 12px;
+  }
+  .footer-social-link svg {
+    height: 22px;
+    width: 22px;
+  }
+}
+
 @media (min-width: 1024px) {
   .footer {
     padding-left: 48px;

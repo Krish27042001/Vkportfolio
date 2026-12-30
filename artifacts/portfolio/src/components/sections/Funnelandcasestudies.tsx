@@ -30,7 +30,7 @@ interface CaseStudy {
 const funnelStages: FunnelStage[] = [
   {
     label: "Impressions",
-    value: "500K / month",
+    value: "500K / Year",
     sub: "",
     pct: 100,
     color: "#534AB7",
@@ -61,8 +61,8 @@ const funnelStages: FunnelStage[] = [
     textColor: "#fff",
   },
   {
-    label: "MQLs",
-    value: "324 MQLs",
+    label: "SQLs",
+    value: "324 SQLs",
     sub: "",
     pct: 16,
     color: "#7F77DD",
@@ -81,7 +81,7 @@ const funnelStages: FunnelStage[] = [
 const funnelStats = [
   { num: "3.6%", label: "Avg. CTR", highlight: false },
   { num: "12%", label: "LP conv. rate", highlight: false },
-  { num: "30%", label: "Lead-to-MQL", highlight: false },
+  { num: "30%", label: "Lead-to-SQL", highlight: false },
   { num: "6%", label: "Close rate", highlight: true },
 ];
 
@@ -95,7 +95,7 @@ const caseStudies: CaseStudy[] = [
       { num: "↓ 58%", label: "Cost per lead" },
       { num: "3.8x", label: "Qualified leads" },
       { num: "12%", label: "LP conv. rate" },
-      { num: "₹12L", label: "Budget managed" },
+      { num: "₹12L", label: "Budget managed on average" },
     ],
   },
   {

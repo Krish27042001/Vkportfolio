@@ -113,7 +113,7 @@ export default function About() {
               {[
                 { value: "3+",   label: "Years Experience"   },
                 { value: "340%", label: "Lead Volume Growth" },
-                { value: "$2M+", label: "Ad Spend Managed"   },
+                { value: "₹20M+", label: "Ad Spend Managed"   },
                 { value: "4.8x", label: "Average ROAS"       },
               ].map((s, i) => (
                 <div key={i} className="about-stat">

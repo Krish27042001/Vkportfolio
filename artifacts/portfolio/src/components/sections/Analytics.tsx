@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Zap, ShoppingCart, Share2, Brain, Cpu, FileText,
@@ -250,6 +250,56 @@ const brandSvgComponents = [
   TableauIcon, InstagramIcon, TikTokIcon, SalesforceIcon, ZohoIcon,
 ];
 
+/* ── Tilt wrapper ──────────────────────────────────────────────────────────
+   Handles the 3D tilt-on-hover effect via direct style updates on a ref,
+   kept separate from the outer motion.div so it never fights with
+   Framer's own transform handling on entrance/exit. ── */
+
+function TiltCard({ children }: { children: React.ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const reduceMotion = useRef(
+    typeof window !== "undefined" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (reduceMotion.current) return;
+    const el = ref.current;
+    if (!el) return;
+
+    const rect = el.getBoundingClientRect();
+    const px = (e.clientX - rect.left) / rect.width;   // 0 → 1 across the card
+    const py = (e.clientY - rect.top) / rect.height;   // 0 → 1 down the card
+
+    const rotateY = (px - 0.5) * 16;  // left/right tilt, ±8deg
+    const rotateX = (0.5 - py) * 16;  // up/down tilt, ±8deg
+
+    el.style.transform =
+      `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px) scale3d(1.03, 1.03, 1.03)`;
+    el.style.setProperty("--mx", `${px * 100}%`);
+    el.style.setProperty("--my", `${py * 100}%`);
+  };
+
+  const handleMouseLeave = () => {
+    const el = ref.current;
+    if (!el) return;
+    el.style.transform =
+      "perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0) scale3d(1, 1, 1)";
+  };
+
+  return (
+    <div
+      ref={ref}
+      className="analytics-card"
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+    >
+      <div className="analytics-card-glare" />
+      {children}
+    </div>
+  );
+}
+
 export default function Analytics() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [showAll, setShowAll] = useState(false);
@@ -323,26 +373,28 @@ export default function Analytics() {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.3, delay: (index % 10) * 0.04 }}
-                  className="analytics-card"
+                  className="analytics-card-outer"
                   style={{ "--tool-glow": tool.glow } as React.CSSProperties}
                   title={tool.name}
                 >
-                  <div
-                    className="analytics-icon-box"
-                    style={{ backgroundColor: tool.bg }}
-                  >
-                    {isBrand ? (
-                      <Icon />
-                    ) : (
-                      <Icon
-                        size={28}
-                        color={(tool as any).iconColor || "#ffffff"}
-                        aria-hidden="true"
-                      />
-                    )}
-                  </div>
-                  <span className="analytics-tool-name">{tool.name}</span>
-                  <span className="analytics-tool-category">{tool.category}</span>
+                  <TiltCard>
+                    <div
+                      className="analytics-icon-box"
+                      style={{ backgroundColor: tool.bg }}
+                    >
+                      {isBrand ? (
+                        <Icon />
+                      ) : (
+                        <Icon
+                          size={28}
+                          color={(tool as any).iconColor || "#ffffff"}
+                          aria-hidden="true"
+                        />
+                      )}
+                    </div>
+                    <span className="analytics-tool-name">{tool.name}</span>
+                    <span className="analytics-tool-category">{tool.category}</span>
+                  </TiltCard>
                 </motion.div>
               );
             })}

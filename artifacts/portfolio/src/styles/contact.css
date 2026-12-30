@@ -199,6 +199,8 @@
   line-height: 1.2;
   display: block;
   transition: color 0.15s ease;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 .contact-item-link:hover {
@@ -331,10 +333,27 @@
    =========================== */
 
 @media (max-width: 640px) {
+  .contact-section {
+    padding: 56px 20px;
+  }
   .contact-grid {
     grid-template-columns: 1fr;
+    gap: 40px;
   }
   .contact-socials-row {
     gap: 16px;
+  }
+  .contact-image-section {
+    padding: 32px 0;
+    margin: 32px 0;
+  }
+  .contact-item {
+    margin-bottom: 24px;
+  }
+  .contact-item-link {
+    font-size: 17px;
+  }
+  .contact-divider {
+    margin-bottom: 40px;
   }
 }

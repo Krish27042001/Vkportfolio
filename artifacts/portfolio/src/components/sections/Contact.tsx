@@ -31,13 +31,13 @@ export default function Contact() {
 
         {/* Center Image Section */}
 <div className="contact-image-section">
-  <p className="contact-signature">~ Vamsi Krishna M ~</p>
+  {/* <p className="contact-signature">~ Vamsi Krishna M ~</p> */}
   <div className="contact-avatar">
     {/* Replace src below with your actual photo path */}
     {/* <img src="/your-photo.jpg" alt="Vamsi Krishna" /> */}
-    <span className="contact-avatar-initials">VK</span>
+    {/* <span className="contact-avatar-initials">VK</span> */}
   </div>
-  <p className="contact-avatar-caption">Digital Marketing Expert</p>
+  {/* <p className="contact-avatar-caption">Digital Marketing Expert</p> */}
 </div>
 
         <div className="contact-divider" />
