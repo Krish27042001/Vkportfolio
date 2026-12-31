@@ -1,49 +1,516 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    
-    <title>Vamsi Krishna | Digital Marketing Expert & Performance Marketing Specialist</title>
-    <meta name="description" content="Vamsi Krishna is a ROI-driven Digital Marketing Specialist, PPC Campaign Expert, and B2B Lead Generation professional. Transforming ad spend into scalable growth." />
-    <meta name="keywords" content="Digital Marketing Expert, Performance Marketing Specialist, B2B Lead Generation, PPC Campaign Expert, Google Ads Specialist, Meta Ads Expert, Conversion Rate Optimization, Growth Marketer" />
-    
-    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
-    <link rel="canonical" href="https://vamsikrishna.portfolio.app" />
-    <link href="https://fonts.googleapis.com/css2?family=Droid+Sans:wght@400;700&display=swap" rel="stylesheet">
-    
-    <meta property="og:title" content="Vamsi Krishna | Digital Marketing Expert & Performance Marketing Specialist" />
-    <meta property="og:description" content="Vamsi Krishna is a ROI-driven Digital Marketing Specialist, PPC Campaign Expert, and B2B Lead Generation professional. Transforming ad spend into scalable growth." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vamsi Krishnan | Digital Marketer</title>
+    <meta name="description" content="Vamsi Krishnan is a digital marketer who designs, creates content, and runs ads that bring customers. Portfolio, services, and contact." />
+    <meta name="theme-color" content="#E9E6E1" />
+    <meta property="og:title" content="Vamsi Krishnan | Digital Marketer" />
+    <meta property="og:description" content="I design, post and run ads that bring you customers." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://vamsikrishna.portfolio.app" />
-    <meta property="og:image" content="https://vamsikrishna.portfolio.app/og-image.png" />
-    
+    <meta property="og:url" content="https://vamsikrishnan.in/" />
+    <meta property="og:image" content="https://vamsikrishnan.in/og-placeholder.svg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Vamsi Krishna | Digital Marketing Expert" />
-    <meta name="twitter:description" content="ROI-driven Digital Marketing Specialist focusing on PPC, B2B Lead Generation, and Growth Marketing." />
-    <meta name="twitter:image" content="https://vamsikrishna.portfolio.app/og-image.png" />
-
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Vamsi Krishna",
-      "jobTitle": "Digital Marketing Expert",
-      "url": "https://vamsikrishna.portfolio.app",
-      "knowsAbout": [
-        "Digital Marketing",
-        "Performance Marketing",
-        "B2B Lead Generation",
-        "PPC Campaigns",
-        "Google Ads",
-        "Meta Ads",
-        "Conversion Rate Optimization"
+      "name": "Vamsi Krishnan",
+      "url": "https://vamsikrishnan.in",
+      "jobTitle": "Digital Marketer",
+      "description": "Digital marketer specializing in design, content, ads, and analytics.",
+      "sameAs": [
+        "https://instagram.com/[PLACEHOLDER]"
       ]
     }
     </script>
+    <!-- Google Analytics placeholder: replace G-XXXXXXXXXX -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <div id="app-loader" class="loader" aria-hidden="true">
+      <div class="loader-mark">
+        <span class="loader-dot"></span>
+        <span class="loader-name">VK</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#hero" data-scene-nav="0" aria-label="Vamsi Krishnan home">
+        <span class="brand-mark">VK</span>
+        <span class="brand-name">Vamsi Krishnan</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="scene-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="scene-nav" id="scene-nav" aria-label="Scene navigation">
+        <p class="scene-nav-label">The journey</p>
+        <ol class="scene-nav-list">
+          <li><button class="scene-nav-btn is-active" data-scene-nav="0"><span class="scene-nav-num">01</span><span class="scene-nav-text">Universe</span></button></li>
+          <li><button class="scene-nav-btn" data-scene-nav="1"><span class="scene-nav-num">02</span><span class="scene-nav-text">Growth Engine</span></button></li>
+          <li><button class="scene-nav-btn" data-scene-nav="2"><span class="scene-nav-num">03</span><span class="scene-nav-text">Tools</span></button></li>
+          <li><button class="scene-nav-btn" data-scene-nav="3"><span class="scene-nav-num">04</span><span class="scene-nav-text">Work</span></button></li>
+          <li><button class="scene-nav-btn" data-scene-nav="4"><span class="scene-nav-num">05</span><span class="scene-nav-text">Results</span></button></li>
+          <li><button class="scene-nav-btn" data-scene-nav="5"><span class="scene-nav-num">06</span><span class="scene-nav-text">Contact</span></button></li>
+        </ol>
+        <a class="scene-nav-blog" href="/blog.html">Journal / Blog</a>
+      </nav>
+    </header>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+
+    <canvas id="webgl" class="webgl-canvas" aria-hidden="true"></canvas>
+    <div id="webgl-fallback" class="webgl-fallback" aria-hidden="true">
+      <div class="fallback-orb"></div>
+    </div>
+
+    <main id="main-content">
+      <!-- SCENE 1: SOCIAL UNIVERSE -->
+      <section class="scene scene-hero" id="hero" data-scene="0">
+        <div class="scene-inner hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">
+              <span class="eyebrow-line"></span>
+              Digital Marketer / Designer / Ads
+            </p>
+            <h1 class="hero-title" aria-label="Vamsi Krishnan">
+              <span class="hero-title-line hero-title-back">VAMSI</span>
+              <span class="hero-title-line hero-title-front">KRISHNAN</span>
+            </h1>
+            <p class="hero-lead">I design, post and run ads that bring you customers.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work" data-scene-nav="3">
+                <span>See my work</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%20Vamsi%2C%20I%27d%20like%20to%20talk%20about%20marketing." target="_blank" rel="noopener noreferrer">
+                <span>Message me on WhatsApp</span>
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-meta-item"><span class="meta-dot"></span>Available for projects</span>
+              <span class="hero-meta-item">Based in India</span>
+            </div>
+          </div>
+
+          <div class="hero-portrait-wrap" id="hero-portrait-wrap">
+            <div class="hero-portrait-frame">
+              <div class="hero-portrait-glow"></div>
+              <div class="hero-portrait-card">
+                <img
+                  src="/assets/photo.png"
+                  alt="Portrait of Vamsi Krishnan"
+                  class="hero-portrait"
+                  id="hero-portrait"
+                  loading="eager"
+                  fetchpriority="high"
+                  onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"
+                />
+                <div class="hero-portrait-placeholder" aria-hidden="true">
+                  <span class="portrait-initials">VK</span>
+                  <span class="portrait-note">Drop your cut-out photo at<br><code>/public/assets/photo.png</code></span>
+                </div>
+              </div>
+              <div class="orbit-chip orbit-chip-a" data-parallax="0.035">
+                <span class="chip-icon">✦</span>
+                <span>Design</span>
+              </div>
+              <div class="orbit-chip orbit-chip-b" data-parallax="0.02">
+                <span class="chip-icon chip-icon-blue">◎</span>
+                <span>Ads</span>
+              </div>
+              <div class="orbit-chip orbit-chip-c" data-parallax="0.028">
+                <span class="chip-icon">▣</span>
+                <span>Content</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span class="scroll-hint-line"></span>
+          <span class="scroll-hint-text">Scroll to explore</span>
+        </div>
+      </section>
+
+      <!-- SCENE 2: GROWTH ENGINE -->
+      <section class="scene scene-growth" id="services" data-scene="1">
+        <div class="scene-inner growth-inner">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow-line"></span><span class="scene-index">02 / Growth Engine</span></p>
+            <h2 class="section-title">One engine.<br><span class="title-serif">Four ways to grow.</span></h2>
+            <p class="section-lead">I connect the creative and the numbers, so every post and every rupee has a job.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-num">01</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M7 7l10 10M17 7 7 17" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <h3 class="service-title">Design</h3>
+              <p class="service-desc">[PLACEHOLDER] One sentence on what the client gets from design.</p>
+              <div class="service-line"></div>
+            </article>
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-num">02</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <h3 class="service-title">Content</h3>
+              <p class="service-desc">[PLACEHOLDER] One sentence on what the client gets from content.</p>
+              <div class="service-line"></div>
+            </article>
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-num">03</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <h3 class="service-title">Ads</h3>
+              <p class="service-desc">[PLACEHOLDER] One sentence on what the client gets from ads.</p>
+              <div class="service-line"></div>
+            </article>
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-num">04</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M7 16V9m5 7V5m5 11v-7" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+              </div>
+              <h3 class="service-title">Analytics</h3>
+              <p class="service-desc">[PLACEHOLDER] One sentence on what the client gets from analytics.</p>
+              <div class="service-line"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- SCENE 3: TOOLS -->
+      <section class="scene scene-tools" id="tools" data-scene="2">
+        <div class="scene-inner tools-inner">
+          <div class="section-head section-head-row">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span><span class="scene-index">03 / Tools</span></p>
+              <h2 class="section-title">The stack behind<br><span class="title-serif">the work.</span></h2>
+            </div>
+            <p class="section-lead">The tools I use to design, publish, run ads, and read the numbers. Hover or tap a tile.</p>
+          </div>
+          <div class="tools-stage" id="tools-stage">
+            <div class="tool-tile" tabindex="0" data-tool="Photoshop" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/photoshop.svg" alt="Photoshop logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">Ps</span>
+                </div>
+                <span class="tool-name">Photoshop</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+            <div class="tool-tile" tabindex="0" data-tool="Illustrator" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/illustrator.svg" alt="Illustrator logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">Ai</span>
+                </div>
+                <span class="tool-name">Illustrator</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+            <div class="tool-tile" tabindex="0" data-tool="Premiere Pro" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/premiere.svg" alt="Premiere Pro logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">Pr</span>
+                </div>
+                <span class="tool-name">Premiere Pro</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+            <div class="tool-tile" tabindex="0" data-tool="Meta Ads" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/meta.svg" alt="Meta Ads logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">M</span>
+                </div>
+                <span class="tool-name">Meta Ads</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+            <div class="tool-tile" tabindex="0" data-tool="Google Ads" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/google-ads.svg" alt="Google Ads logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">G</span>
+                </div>
+                <span class="tool-name">Google Ads</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+            <div class="tool-tile" tabindex="0" data-tool="Analytics" data-use="[PLACEHOLDER] What I use it for.">
+              <div class="tool-tile-inner">
+                <div class="tool-logo-wrap">
+                  <img src="/assets/logos/analytics.svg" alt="Analytics logo" class="tool-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <span class="tool-logo-fallback" style="display:none">A</span>
+                </div>
+                <span class="tool-name">Analytics</span>
+                <span class="tool-use">[PLACEHOLDER] What I use it for.</span>
+              </div>
+            </div>
+          </div>
+          <p class="tools-note">[PLACEHOLDER] Add/remove tools by dropping SVGs into <code>/public/assets/logos/</code> and editing this list.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 4: PHONE SHOWCASE / WORK -->
+      <section class="scene scene-work" id="work" data-scene="3">
+        <div class="scene-inner work-inner">
+          <div class="work-layout">
+            <div class="work-sticky">
+              <p class="eyebrow"><span class="eyebrow-line"></span><span class="scene-index">04 / The Work</span></p>
+              <h2 class="section-title">Campaigns built<br><span class="title-serif">to be felt.</span></h2>
+              <p class="section-lead">A few projects where design, content and ads worked as one. (Placeholders until you upload your work.)</p>
+              <div class="phone-mock" aria-hidden="true">
+                <div class="phone-frame">
+                  <div class="phone-notch"></div>
+                  <div class="phone-screen" id="phone-screen">
+                    <div class="phone-screen-slide is-active" data-project="0">
+                      <div class="phone-screen-art art-a">
+                        <span class="phone-art-label">PROJECT 01</span>
+                        <span class="phone-art-sub">[Upload media]</span>
+                      </div>
+                    </div>
+                    <div class="phone-screen-slide" data-project="1">
+                      <div class="phone-screen-art art-b">
+                        <span class="phone-art-label">PROJECT 02</span>
+                        <span class="phone-art-sub">[Upload media]</span>
+                      </div>
+                    </div>
+                    <div class="phone-screen-slide" data-project="2">
+                      <div class="phone-screen-art art-c">
+                        <span class="phone-art-label">PROJECT 03</span>
+                        <span class="phone-art-sub">[Upload media]</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone-glow"></div>
+              </div>
+            </div>
+
+            <div class="work-projects">
+              <article class="project-card" data-project="0">
+                <div class="project-media">
+                  <div class="project-media-placeholder">
+                    <span>[PLACEHOLDER PROJECT IMAGE / GIF]</span>
+                    <span class="project-media-path">/public/assets/portfolio/project-1.jpg</span>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <p class="project-tag">[PLACEHOLDER: Industry / Campaign type]</p>
+                  <h3 class="project-title">[Project Name 01]</h3>
+                  <div class="project-detail">
+                    <p><span class="project-label">Problem</span>[PLACEHOLDER] What was the challenge?</p>
+                    <p><span class="project-label">What I did</span>[PLACEHOLDER] Design/content/ads you handled.</p>
+                    <p><span class="project-label">Result</span>[PLACEHOLDER — add real number when ready]</p>
+                  </div>
+                  <button class="project-link" type="button" data-open-project="0">View project <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+
+              <article class="project-card" data-project="1">
+                <div class="project-media">
+                  <div class="project-media-placeholder">
+                    <span>[PLACEHOLDER PROJECT IMAGE / GIF]</span>
+                    <span class="project-media-path">/public/assets/portfolio/project-2.jpg</span>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <p class="project-tag">[PLACEHOLDER: Industry / Campaign type]</p>
+                  <h3 class="project-title">[Project Name 02]</h3>
+                  <div class="project-detail">
+                    <p><span class="project-label">Problem</span>[PLACEHOLDER] What was the challenge?</p>
+                    <p><span class="project-label">What I did</span>[PLACEHOLDER] Design/content/ads you handled.</p>
+                    <p><span class="project-label">Result</span>[PLACEHOLDER — add real number when ready]</p>
+                  </div>
+                  <button class="project-link" type="button" data-open-project="1">View project <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+
+              <article class="project-card" data-project="2">
+                <div class="project-media">
+                  <div class="project-media-placeholder">
+                    <span>[PLACEHOLDER PROJECT IMAGE / GIF]</span>
+                    <span class="project-media-path">/public/assets/portfolio/project-3.jpg</span>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <p class="project-tag">[PLACEHOLDER: Industry / Campaign type]</p>
+                  <h3 class="project-title">[Project Name 03]</h3>
+                  <div class="project-detail">
+                    <p><span class="project-label">Problem</span>[PLACEHOLDER] What was the challenge?</p>
+                    <p><span class="project-label">What I did</span>[PLACEHOLDER] Design/content/ads you handled.</p>
+                    <p><span class="project-label">Result</span>[PLACEHOLDER — add real number when ready]</p>
+                  </div>
+                  <button class="project-link" type="button" data-open-project="2">View project <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 5: FUNNEL JOURNEY / RESULTS -->
+      <section class="scene scene-funnel" id="results" data-scene="4">
+        <div class="scene-inner funnel-inner">
+          <div class="section-head section-head-center">
+            <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span class="scene-index">05 / The Journey</span><span class="eyebrow-line"></span></p>
+            <h2 class="section-title section-title-light">From attention<br><span class="title-serif title-serif-cobalt">to customers.</span></h2>
+            <p class="section-lead section-lead-light">Every campaign is a journey. Here’s how it flows — real numbers will replace the placeholders below.</p>
+          </div>
+
+          <div class="funnel-flow">
+            <div class="funnel-step">
+              <div class="funnel-step-visual"><span class="funnel-ring"></span><span class="funnel-dot"></span></div>
+              <p class="funnel-metric">[—]</p>
+              <p class="funnel-label">Reach</p>
+              <p class="funnel-desc">[PLACEHOLDER: real reach number]</p>
+            </div>
+            <div class="funnel-connector" aria-hidden="true"></div>
+            <div class="funnel-step">
+              <div class="funnel-step-visual"><span class="funnel-ring"></span><span class="funnel-dot"></span></div>
+              <p class="funnel-metric">[—]</p>
+              <p class="funnel-label">Clicks</p>
+              <p class="funnel-desc">[PLACEHOLDER: real clicks number]</p>
+            </div>
+            <div class="funnel-connector" aria-hidden="true"></div>
+            <div class="funnel-step">
+              <div class="funnel-step-visual"><span class="funnel-ring"></span><span class="funnel-dot"></span></div>
+              <p class="funnel-metric">[—]</p>
+              <p class="funnel-label">Leads</p>
+              <p class="funnel-desc">[PLACEHOLDER: real leads number]</p>
+            </div>
+            <div class="funnel-connector" aria-hidden="true"></div>
+            <div class="funnel-step">
+              <div class="funnel-step-visual"><span class="funnel-ring"></span><span class="funnel-dot"></span></div>
+              <p class="funnel-metric">[—]</p>
+              <p class="funnel-label">Customers</p>
+              <p class="funnel-desc">[PLACEHOLDER: real customers number]</p>
+            </div>
+          </div>
+
+          <p class="funnel-note">Numbers shown only when you provide real data in <code>content.md</code>. No invented metrics.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 6: CONTACT -->
+      <section class="scene scene-contact" id="contact" data-scene="5">
+        <div class="scene-inner contact-inner">
+          <div class="contact-left">
+            <p class="eyebrow"><span class="eyebrow-line"></span><span class="scene-index">06 / Let's talk</span></p>
+            <h2 class="section-title">Let’s build your<br><span class="title-serif">next customer.</span></h2>
+            <p class="section-lead">Tell me what you’re selling. I’ll tell you how we can bring the right people to it.</p>
+
+            <div class="contact-channels">
+              <a class="channel" href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%20Vamsi%2C%20I%27d%20like%20to%20talk%20about%20marketing." target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true">WA</span>
+                <span class="channel-body">
+                  <span class="channel-label">WhatsApp</span>
+                  <span class="channel-value">[PLACEHOLDER: +91 XXXXX XXXXX]</span>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="channel" href="mailto:hello@vamsikrishnan.in">
+                <span class="channel-icon" aria-hidden="true">@</span>
+                <span class="channel-body">
+                  <span class="channel-label">Email</span>
+                  <span class="channel-value">[PLACEHOLDER: hello@vamsikrishnan.in]</span>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="channel" href="https://instagram.com/[PLACEHOLDER]" target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true">IG</span>
+                <span class="channel-body">
+                  <span class="channel-label">Instagram</span>
+                  <span class="channel-value">[PLACEHOLDER: @handle]</span>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true">
+              <input type="hidden" name="form-name" value="contact" />
+              <label class="field">
+                <span class="field-label">Your name</span>
+                <input class="field-input" type="text" name="name" autocomplete="name" placeholder="Your name" required />
+              </label>
+              <label class="field">
+                <span class="field-label">Email or WhatsApp</span>
+                <input class="field-input" type="text" name="contact" placeholder="How can I reach you?" required />
+              </label>
+              <label class="field">
+                <span class="field-label">What do you need?</span>
+                <textarea class="field-input field-textarea" name="message" rows="4" placeholder="Tell me about your business and goal..." required></textarea>
+              </label>
+              <button class="btn btn-primary btn-submit" type="submit">
+                <span>Send message</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5"/></svg>
+              </button>
+              <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="audit-card">
+              <p class="audit-eyebrow">Free offer</p>
+              <h3 class="audit-title">15-minute page audit</h3>
+              <p class="audit-desc">[PLACEHOLDER] A short, no-pressure review of your page/ad — you’ll get 2–3 clear fixes.</p>
+              <a class="btn btn-secondary btn-audit" href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%20Vamsi%2C%20I%27d%20like%20the%20free%2015-minute%20page%20audit." target="_blank" rel="noopener noreferrer">Book the free audit</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark">VK</span>
+          <span class="footer-name">Vamsi Krishnan</span>
+        </div>
+        <p class="footer-copy">© <span id="footer-year"></span> Vamsi Krishnan. Built with care.</p>
+        <div class="footer-links">
+          <a href="https://instagram.com/[PLACEHOLDER]" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="mailto:hello@vamsikrishnan.in">Email</a>
+          <a href="/blog.html">Blog</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project details">
+      <div class="project-modal-backdrop" id="project-modal-backdrop"></div>
+      <div class="project-modal-panel">
+        <button class="project-modal-close" id="project-modal-close" aria-label="Close project" type="button">×</button>
+        <p class="project-tag" id="modal-tag">[PLACEHOLDER]</p>
+        <h3 class="project-title" id="modal-title">[Project]</h3>
+        <div class="project-modal-media" id="modal-media"><span>[PLACEHOLDER: project media]</span></div>
+        <div class="project-detail" id="modal-detail"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
